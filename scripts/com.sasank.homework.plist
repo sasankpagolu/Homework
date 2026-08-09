@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.sasank.homework</string>
+
+    <!-- Homebrew's python, not /usr/bin/python3: the system one is 3.9, is
+         end-of-life, and can be moved or removed by a macOS update. -->
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/homebrew/bin/python3.13</string>
+        <string>/Users/sasank/Code/Homework/server.py</string>
+    </array>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/sasank/Code/Homework</string>
+
+    <key>RunAtLoad</key>
+    <true/>
+
+    <!-- Restart if it ever exits, so the phones don't find a dead server. -->
+    <key>KeepAlive</key>
+    <true/>
+
+    <key>ThrottleInterval</key>
+    <integer>10</integer>
+
+    <key>StandardOutPath</key>
+    <string>/Users/sasank/Library/Logs/homework.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/sasank/Library/Logs/homework.log</string>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>HOMEWORK_PORT</key>
+        <string>8787</string>
+        <key>HOMEWORK_DB</key>
+        <string>/Users/sasank/Code/Homework/homework.db</string>
+    </dict>
+</dict>
+</plist>

@@ -1,0 +1,59 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Homework">
+<meta name="theme-color" content="#f7f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101014" media="(prefers-color-scheme: dark)">
+<title>Homework</title>
+
+<link rel="manifest" href="/manifest.json">
+<link rel="apple-touch-icon" href="/icons/icon-180.png">
+<link rel="stylesheet" href="/styles.css">
+
+<header class="topbar">
+  <h1>Homework</h1>
+  <span id="sync-dot" class="sync-dot" title="Sync status" aria-live="polite"></span>
+</header>
+
+<nav class="segmented" role="tablist" aria-label="Views">
+  <button role="tab" class="seg active" data-view="today" aria-selected="true">Today</button>
+  <button role="tab" class="seg" data-view="trends" aria-selected="false">Trends</button>
+</nav>
+
+<main>
+  <section id="view-today" class="view active">
+    <div class="period-nav">
+      <button id="day-prev" class="nav-btn" aria-label="Previous day">&lsaquo;</button>
+      <button id="day-label" class="period-label"></button>
+      <button id="day-next" class="nav-btn" aria-label="Next day">&rsaquo;</button>
+    </div>
+
+    <ul id="chores" class="chores"></ul>
+    <p class="hint">Tap the note icon on a chore &mdash; you each keep your own note.</p>
+  </section>
+
+  <section id="view-trends" class="view">
+    <div class="segmented sub" role="tablist" aria-label="Range">
+      <button role="tab" class="seg active" data-range="week" aria-selected="true">Week</button>
+      <button role="tab" class="seg" data-range="month" aria-selected="false">Month</button>
+    </div>
+
+    <div class="period-nav">
+      <button id="period-prev" class="nav-btn" aria-label="Previous period">&lsaquo;</button>
+      <button id="period-label" class="period-label"></button>
+      <button id="period-next" class="nav-btn" aria-label="Next period">&rsaquo;</button>
+    </div>
+
+    <div id="totals" class="totals"></div>
+
+    <h2 class="section-heading" id="heading-history">Over time</h2>
+    <div id="history" class="history"></div>
+
+    <h2 class="section-heading" id="heading-chore">By chore</h2>
+    <ul id="by-chore" class="by-chore"></ul>
+    <div id="chore-detail" class="chore-detail" hidden></div>
+  </section>
+</main>
+
+<script type="module" src="/app.js"></script>

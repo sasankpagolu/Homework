@@ -1,0 +1,19 @@
+# The live database -- household data, never belongs in a public repo.
+homework.db
+homework.db-wal
+homework.db-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Backups live in the repo folder for convenience but are NOT committed:
+# they are snapshots of the same private data.
+backups/
+
+# Real names / seed data for this household.
+seed.json
+
+*.log
+__pycache__/
+*.pyc
+.DS_Store

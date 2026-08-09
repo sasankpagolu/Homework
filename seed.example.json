@@ -1,0 +1,12 @@
+{
+  "_comment": "Copy to seed.json and fill in. seed.json is gitignored. Only used to populate an empty database; after that, people and categories live in SQLite. `color` must be blue or amber.",
+  "people": [
+    { "id": "person-1", "name": "Person One", "initials": "P1", "color": "blue",  "sort_order": 0 },
+    { "id": "person-2", "name": "Person Two", "initials": "P2", "color": "amber", "sort_order": 1 }
+  ],
+  "categories": [
+    { "id": "cooking",  "name": "Cooking",  "icon": "🍳", "sort_order": 0 },
+    { "id": "dishes",   "name": "Dishes",   "icon": "🍽", "sort_order": 1 },
+    { "id": "bathroom", "name": "Bathroom", "icon": "🚿", "sort_order": 2 }
+  ]
+}
